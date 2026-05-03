@@ -28,6 +28,11 @@ The scripts provided implement a complete audio enhancement pipeline, moving fro
 | target_signal.wav | Example target audio (Male speech). |
 | interference_signal1.wav | Example interference audio (Female speech). |
 
+## Dataset Acknowledgement
+
+The speech signals used in this pipeline for simulation and testing are sourced from the **LibriSpeech** ASR corpus. LibriSpeech is a large-scale corpus of read English speech based on LibriVox audiobooks, which provides the foundational male and female voice samples for the target and interference signals used in this implementation.
+
+
 ## Processing Pipeline
 
 The pipeline follows a structured stage-based approach:
