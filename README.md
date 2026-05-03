@@ -22,7 +22,7 @@ The scripts provided implement a complete audio enhancement pipeline, moving fro
 
 | File | Description |
 | :--- | :--- |
-| process_task1_tuned_smooth.m | Main script for Task 1 (Anechoic environment). |
+| process_task1.m | Main script for Task 1 (Anechoic environment). |
 | process_task2.m | Main script for Task 2 (Reverberant environment). |
 | dl_denoise.py | Python wrapper to run the CleanUNet deep learning model. |
 | target_signal.wav | Example target audio (Male speech). |
