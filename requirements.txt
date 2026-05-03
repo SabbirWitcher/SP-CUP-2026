@@ -1,0 +1,19 @@
+# Requirements for CleanUNet Deep Learning Denoising
+# Install with: pip install -r requirements.txt
+
+# Core dependencies
+torch>=2.0.0
+torchaudio>=2.0.0
+soundfile>=0.12.1
+
+# CleanUNet and its dependencies
+cleanunet
+pillow>=9.0.0
+inflect>=5.0.0
+scipy>=1.9.0
+tqdm>=4.65.0
+pystoi>=0.3.0
+requests>=2.28.0
+
+# Optional: DNS64 model (uncomment if needed)
+# git+https://github.com/facebookresearch/denoiser
